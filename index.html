@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One Stage — The Program · A/B</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--bg:#0B0B10;--panel:#14141B;--line:#262630;--ink:#F5F4FA;--ink2:#A8A6B8;--ink3:#716F82;--gold:#FACE55;--vh:#F72585;--esc:#17B8FF;
+--disp:"Avenir Next Condensed","Arial Narrow","Helvetica Neue",system-ui,sans-serif;--body:"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;--mono:"SF Mono",ui-monospace,Consolas,monospace;}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(1200px 600px at 50% -10%,#15151f,#0B0B10);color:var(--ink);font-family:var(--body);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 20px;gap:34px}
+.brand{font-family:var(--disp);font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:15px;color:var(--ink)}
+.brand span{color:var(--gold)}
+h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(38px,7vw,72px);line-height:1;margin:0;text-align:center;text-wrap:balance}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{color:var(--ink2);max-width:56ch;text-align:center;margin:0;font-size:17px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink3)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,340px));gap:20px;width:100%;max-width:720px}
+@media(max-width:640px){.cards{grid-template-columns:1fr}}
+a.card{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px 24px;transition:border-color .15s,transform .15s}
+a.card:hover{transform:translateY(-3px)}
+a.card.va:hover{border-color:var(--vh)}
+a.card.vb:hover{border-color:var(--esc)}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.va .tag{color:var(--vh)} .vb .tag{color:var(--esc)}
+.ct{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:26px;line-height:1.05}
+.cd{color:var(--ink2);font-size:14px;margin:0}
+.go{margin-top:6px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.va .go{color:var(--vh)} .vb .go{color:var(--esc)}
+.foot{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--ink3);text-align:center;max-width:60ch}
+</style>
+</head>
+<body>
+  <div class="brand">One <span>Stage</span></div>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:14px">
+    <div class="eyebrow">Valhallan · XP League · ESC Nationals</div>
+    <h1>The program,<br><em>two ways.</em></h1>
+    <p class="sub">The full customer-acquisition strategy for the youth esports ecosystem, presented as an A/B pair. Open either version.</p>
+  </div>
+  <div class="cards">
+    <a class="card va" href="a.html">
+      <span class="tag">Variant A</span>
+      <span class="ct">The Program</span>
+      <p class="cd">The original story-driven build: state of the channels, market case, story architecture, entity plans, the machine, and the full document appendix.</p>
+      <span class="go">Open A →</span>
+    </a>
+    <a class="card vb" href="b.html">
+      <span class="tag">Variant B</span>
+      <span class="ct">Customer Acquisition</span>
+      <p class="cd">Adds the full-strategy framing, cited market facts, the confirmed lane, a third ICP (coaches), Twitch as the live spine, and a top-end measurement scorecard.</p>
+      <span class="go">Open B →</span>
+    </a>
+  </div>
+  <p class="foot">Confidential — prepared for the ownership group. Not indexed. Audit figures verified July 2026.</p>
+</body>
+</html>
